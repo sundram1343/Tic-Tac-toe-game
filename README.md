@@ -31,13 +31,8 @@ This app supports two-player gameplay with real-time turn tracking, winner detec
 ## 📂 Project Structure
 
 
-├── App.jsx
-├── components
-│ └── icons.jsx
-├── android
-├── ios
-├── package.json
-└── README.md
+<img width="172" height="218" alt="Screenshot 2026-01-01 215021" src="https://github.com/user-attachments/assets/28ada045-7a8c-403e-8148-f07f7d9f5da0" />
+
 
 ---
 
